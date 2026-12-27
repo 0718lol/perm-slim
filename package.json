@@ -1,0 +1,48 @@
+{
+  "name": "perm-slim",
+  "version": "0.1.0",
+  "description": "Health check & slim-down for your AI coding agent's permission rules: leaked secrets in \"don't ask again\" rules, YOLO modes, over-broad wildcards, redundant and one-off rules. Claude Code, Codex, Gemini CLI, Cursor, opencode.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/0718lol/perm-slim.git"
+  },
+  "bugs": {
+    "url": "https://github.com/0718lol/perm-slim/issues"
+  },
+  "homepage": "https://github.com/0718lol/perm-slim#readme",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "perm-slim": "dist/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.ts",
+    "build": "node scripts/build.mjs",
+    "prepack": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.ts",
+    "test:pack": "node scripts/pack-smoke.mjs"
+  },
+  "keywords": [
+    "claude-code",
+    "codex",
+    "gemini-cli",
+    "cursor",
+    "opencode",
+    "permissions",
+    "settings.local.json",
+    "secrets",
+    "security",
+    "yolo",
+    "linter",
+    "cli"
+  ],
+  "files": [
+    "dist",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ]
+}
